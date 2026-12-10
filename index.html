@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Gazon du Groupe – MPG</title>
+<meta name="claude:search" content="Site de la bande de potes qui joue à Mon Petit Gazon (MPG) : classement général des ligues cumulées, derniers résultats, articles après chaque week-end, statistiques, palmarès et historique des saisons. Style journal sportif.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Source+Serif+4:wght@400;600&family=Inter:wght@400;600&display=swap">
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--mut:#5b6478;--line:#d5dbe6;--hl:#ffc857;--up:#2e7d5b;--down:#c8374d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1626;--card:#18223a;--ink:#eef1f6;--mut:#9aa5bd;--line:#2a3654;--up:#4fc08d;--down:#ff7a8d}}
+:root[data-theme="dark"]{--bg:#0f1626;--card:#18223a;--ink:#eef1f6;--mut:#9aa5bd;--line:#2a3654;--up:#4fc08d;--down:#ff7a8d}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+header{padding:20px 16px 0;max-width:900px;margin:auto}
+.logo{font:28px/1.1 "Archivo Black",Impact,sans-serif;margin:0}
+.logo span{background:var(--hl);color:#14213d;padding:0 6px}
+nav{display:flex;gap:4px;margin-top:14px;border-bottom:2px solid var(--ink);overflow-x:auto}
+nav a{padding:8px 14px;text-decoration:none;color:var(--mut);font-weight:600;white-space:nowrap}
+nav a.on{background:var(--ink);color:var(--bg)}
+main{max-width:900px;margin:auto;padding:12px 16px 48px}
+h2{font:22px "Archivo Black",Impact,sans-serif;margin:26px 0 10px}
+h3{margin:18px 0 8px;font-size:16px}
+.sub{color:var(--mut);margin:-4px 0 10px;font-size:14px}
+.une{background:var(--ink);color:var(--bg);padding:22px;margin:16px 0 4px}
+.une small{color:var(--hl);font-weight:600}
+.une b{display:block;font:clamp(24px,6vw,38px)/1.1 "Archivo Black",Impact,sans-serif;margin:6px 0 12px}
+.btn{display:inline-block;background:var(--hl);color:#14213d;padding:7px 14px;font-weight:600;text-decoration:none}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:460px}
+th,td{padding:8px 11px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+th{font-size:13px;color:var(--mut);font-weight:600}
+tr.podium td:first-child{box-shadow:inset 4px 0 var(--hl)}
+tr.last td:first-child{box-shadow:inset 4px 0 var(--down)}
+.pos{color:var(--up)}.neg{color:var(--down)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.m{background:var(--card);border:1px solid var(--line);padding:10px 12px;display:flex;justify-content:space-between;gap:8px}
+.m .w{font-weight:600}
+.list a{display:block;background:var(--card);border:1px solid var(--line);padding:14px 16px;margin-bottom:8px;text-decoration:none;color:inherit}
+.list b{font:18px "Archivo Black",Impact,sans-serif;display:block}
+.list small{color:var(--mut)}
+article{background:var(--card);border:1px solid var(--line);padding:22px}
+article h1{font:clamp(26px,6vw,38px)/1.1 "Archivo Black",Impact,sans-serif;margin:6px 0 14px}
+article p{font:18px/1.65 "Source Serif 4",Georgia,serif;max-width:64ch}
+.back{color:var(--mut);text-decoration:none;display:inline-block;margin:10px 0}
+.sel{display:flex;gap:6px;margin:6px 0 10px;flex-wrap:wrap}
+.sel button{font:inherit;border:1px solid var(--ink);background:var(--card);color:var(--ink);padding:5px 11px;cursor:pointer}
+.sel button.on{background:var(--ink);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+footer{color:var(--mut);font-size:13px;margin-top:30px}
+</style>
+</head>
+<body>
+<header><p class="logo">Le Gazon <span>du Groupe</span></p><nav id="nav"></nav></header>
+<main id="app"><p>Chargement…</p></main>
+<!--DATA-->
+<script>
+var D,A=[],S={};
+var PAGES=[["accueil","Accueil"],["actualite","Actualité"],["stats","Stats"],["palmares","Palmarès"],["historique","Historique"]];
+function e(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function ks(o){return Object.keys(o).sort(function(a,b){return b-a})}
+function cur(){return ks(D.saisons)[0]}
+function T(h,rows,top){var x='<div class="tw"><table><tr>'+h.map(function(v){return'<th>'+v+'</th>'}).join("")+'</tr>';
+rows.forEach(function(r,i){var c=top?(i<3?"podium":(i==rows.length-1?"last":"")):"";x+='<tr class="'+c+'">'+r.map(function(v){return'<td>'+v+'</td>'}).join("")+'</tr>'});return x+'</table></div>'}
+function TC(l,defs,top){var k=(l&&l[0])||{};defs=defs.filter(function(d){return!d[2]||d[2] in k});
+return T(defs.map(function(d){return d[0]}),l.map(function(r){return defs.map(function(d){return d[1](r)})}),top)}
+function df(d){return'<span class="'+(d>0?"pos":d<0?"neg":"")+'">'+(d>0?"+":"")+d+'</span>'}
+function CL(c){return TC(c,[["#",function(r){return r.rang}],["Joueur",function(r){return e(r.joueur)}],["Pts",function(r){return"<b>"+r.pts+"</b>"}],["J",function(r){return r.j}],["V",function(r){return r.v}],["N",function(r){return r.n}],["D",function(r){return r.d}],["BP",function(r){return r.bp}],["BC",function(r){return r.bc}],["Diff",function(r){return df(r.diff)}]],1)}
+function BUT(l){return TC(l,[["Joueur",function(r){return e(r.joueur_foot)}],["Poste",function(r){return e(r.poste)}],["Manager",function(r){return e(r.manager)},"manager"],["Buts MPG",function(r){return"<b>"+r.buts_mpg+"</b>"}],["Buts réels",function(r){return r.buts_reels}],["Note moy.",function(r){return r.note_moy},"note_moy"],["Matchs",function(r){return r.matchs}]])}
+function GAR(l){return TC(l,[["Gardien",function(r){return e(r.joueur_foot)}],["Manager",function(r){return e(r.manager)},"manager"],["Note moy.",function(r){return"<b>"+r.note_moy+"</b>"}],["Matchs",function(r){return r.matchs}],["Meilleure",function(r){return r.meilleure},"meilleure"]])}
+function NOT(l){return TC(l,[["Joueur",function(r){return e(r.joueur_foot)}],["Poste",function(r){return e(r.poste)}],["Manager",function(r){return e(r.joueur)}],["Note",function(r){return"<b>"+r.note_finale+"</b>"}],["Buts MPG",function(r){return r.buts_mpg}],["Saison",function(r){return r.saison},"saison"],["Ligue",function(r){return e(r.ligue)},"ligue"],["J.",function(r){return r.journee}]])}
+function RES(l){return'<div class="grid">'+(l||[]).map(function(m){var a=m.score_dom>m.score_ext,b=m.score_ext>m.score_dom;return'<div class="m"><span class="'+(a?"w":"")+'">'+e(m.domicile)+'</span><b>'+m.score_dom+' – '+m.score_ext+'</b><span class="'+(b?"w":"")+'">'+e(m.exterieur)+'</span></div>'}).join("")+'</div>'}
+function B(list,c,key,lab){return'<div class="sel">'+list.map(function(v){return'<button data-k="'+key+'" data-v="'+e(v)+'" class="'+(v==c?"on":"")+'">'+e(lab?lab(v):v)+'</button>'}).join("")+'</div>'}
+function SL(v){return v=="Global"?"Toutes saisons":"Saison "+v}
+function une(){var a=A[0];return a?'<div class="une"><small>'+e(a.date)+'</small><b>'+e(a.titre)+'</b><a class="btn" href="#'+e(a.id)+'">Lire l’article</a></div>':""}
+function accueil(){var s=cur(),c=D.saisons[s],n=Object.keys(c.ligues).length;
+var h=une()+'<h2>Classement général</h2><p class="sub">Saison '+e(s)+(D.en_cours==s?" (en cours)":"")+' · '+n+' ligue'+(n>1?"s cumulées":"")+'</p>'+CL(c.cumul.classement)+'<h2>Derniers résultats</h2>';
+Object.keys(c.ligues).forEach(function(l){var j=c.ligues[l].derniere_journee;h+='<h3>'+e(l)+' · journée '+j+'</h3>'+RES(c.ligues[l].journees[j])});return h}
+function actualite(p){
+var a=A.filter(function(x){return x.id==p})[0];
+if(a)return'<a class="back" href="#actualite">← Toutes les actualités</a><article><small>'+e(a.date)+'</small><h1>'+e(a.titre)+'</h1>'+a.corps.map(function(t,i){return'<p'+(i?"":' style="font-weight:600"')+'>'+e(t)+'</p>'}).join("")+'</article>';
+if(p!="actualite")return'<p>Page introuvable. <a href="#accueil">Accueil</a></p>';
+return'<h2>Actualité</h2><div class="list">'+(A.length?A.map(function(x){return'<a href="#'+e(x.id)+'"><b>'+e(x.titre)+'</b><small>'+e(x.date)+'</small></a>'}).join(""):"<p>Pas encore d’article.</p>")+'</div>'}
+function stats(){S.sts=S.sts||cur();var g=S.sts=="Global",h='<h2>Stats</h2>'+B(["Global"].concat(ks(D.saisons)),S.sts,"sts",SL),src;
+if(g)src=D.global;else{var c=D.saisons[S.sts],ls=["Cumul"].concat(Object.keys(c.ligues));if(ls.indexOf(S.stl)<0)S.stl="Cumul";h+=B(ls,S.stl,"stl");src=S.stl=="Cumul"?c.cumul:c.ligues[S.stl]}
+return h+'<h3>Classement</h3>'+CL(src.classement)+'<h3>Meilleurs buteurs (buts MPG)</h3>'+BUT(src.buteurs)+'<h3>Gardiens</h3>'+GAR(src.gardiens)+'<h3>Plus belles notes</h3>'+NOT(src.meilleures_notes)}
+function palmares(){var ch=D.global.champions.slice().reverse(),tg={},tl={},ligs={};
+D.global.classement.forEach(function(r){tg[r.joueur]=0;tl[r.joueur]=0});
+ch.forEach(function(c){var fini=c.saison!=D.en_cours;if(fini&&c.cumul in tg)tg[c.cumul]++;for(var l in c.ligues){ligs[l]=1;if(fini&&c.ligues[l] in tl)tl[c.ligues[l]]++}});
+var L=Object.keys(ligs);
+var h='<h2>Palmarès</h2><h3>Grands champions (classement cumulé)</h3>'+T(["Saison","Champion"].concat(L.map(e)),ch.map(function(c){return[c.saison+(c.saison==D.en_cours?" (en cours)":""),"<b>"+e(c.cumul)+"</b>"].concat(L.map(function(l){return e(c.ligues[l]||"–")}))}));
+var pl=Object.keys(tg).sort(function(a,b){return tg[b]-tg[a]||tl[b]-tl[a]});
+h+='<h3>Salle des trophées</h3><p class="sub">Saisons terminées uniquement</p>'+T(["#","Joueur","Titres généraux","Titres de ligue"],pl.map(function(j,i){return[i+1,e(j),"<b>"+tg[j]+"</b>",tl[j]]}),1);
+return h+'<h2>Hall of fame</h2><h3>Meilleurs buteurs de tous les temps</h3>'+BUT(D.global.buteurs)+'<h3>Plus belles notes</h3>'+NOT(D.global.meilleures_notes)+'<h3>Meilleurs gardiens (10 matchs minimum)</h3>'+GAR(D.global.gardiens)}
+function historique(){S.hs=S.hs||cur();var c=D.saisons[S.hs],ls=["Cumul"].concat(Object.keys(c.ligues));if(ls.indexOf(S.hl)<0)S.hl="Cumul";
+var h='<h2>Historique</h2>'+B(ks(D.saisons),S.hs,"hs",SL)+B(ls,S.hl,"hl");
+if(S.hl=="Cumul")return h+CL(c.cumul.classement);
+var l=c.ligues[S.hl],js=[];for(var i=l.derniere_journee;i>0;i--)js.push(i);
+if(!S.hj||!l.journees[S.hj])S.hj=l.derniere_journee;
+return h+CL(l.classement)+'<h3>Résultats par journée</h3>'+B(js,S.hj,"hj",function(v){return"J"+v})+RES(l.journees[S.hj])}
+function render(){var p=(location.hash||"#accueil").slice(1),cp=p.indexOf("article-")==0?"actualite":p,h;
+document.getElementById("nav").innerHTML=PAGES.map(function(x){return'<a href="#'+x[0]+'" class="'+(x[0]==cp?"on":"")+'">'+x[1]+'</a>'}).join("");
+if(!D){document.getElementById("app").innerHTML='<p>Impossible de charger data.json.</p>';return}
+var f={accueil:accueil,stats:stats,palmares:palmares,historique:historique};
+h=f[p]?f[p]():actualite(p);
+document.getElementById("app").innerHTML=h+'<footer>Données mises à jour le '+e(D.genere_le)+'</footer>';
+document.querySelectorAll(".sel button").forEach(function(b){b.onclick=function(){var k=b.dataset.k;S[k]=b.dataset.v;
+if(k=="hs"){S.hl="Cumul";S.hj=null}if(k=="hl")S.hj=null;if(k=="sts")S.stl="Cumul";render()}})}
+function load(f,w){return w?Promise.resolve(w):fetch(f).then(function(r){if(!r.ok)throw 0;return r.json()})}
+window.addEventListener("hashchange",function(){render();window.scrollTo(0,0)});
+Promise.all([load("data.json",window.DATA),load("articles.json",window.ARTICLES).catch(function(){return[]})]).then(function(r){D=r[0];A=r[1]}).catch(function(){D=null}).then(render);
+</script>
+</body>
+</html>
