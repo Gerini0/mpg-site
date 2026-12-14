@@ -1,9 +1,29 @@
 [
- {"id":"article-1","date":"Liga · journée 14","titre":"Sylvain termine en tête, Arsène ferme la marche",
-  "corps":[
-   "Article d’exemple, écrit à partir des vrais résultats de la dernière journée de Liga (saison 7). Les prochains seront rédigés après chaque week-end.",
-   "Sylvain s’est imposé 5 à 3 chez Piel et finit la Liga en tête avec 28 points (9 victoires, 1 nul, 4 défaites) et une différence de buts de +12. Emile, deuxième, le suit à 4 points.",
-   "Maxime a fait la différence à l’extérieur chez Arsène (5-2), avec une note de 9,5 pour Raphinha, la plus belle de la journée. Elie a battu Flo 5-2, et Enzo a pris le dessus sur Emile dans le match le plus prolifique, 7 à 4.",
-   "En bas de tableau, Arsène clôt la saison avec 5 points seulement : une victoire, deux nuls, onze défaites."
-  ]}
+ {
+  "id": "article-saison-7",
+  "date": "Saison 7 · Bilan final",
+  "titre": "Elie sacré pour trois points, Sylvain se console avec deux ligues",
+  "corps": [
+   "Soixante-dix journées, 280 matchs, 1 317 buts, et un verdict à trois points près : Elie remporte le classement général de la saison 7 avec 124 points, devant Sylvain (121). Un sacre arraché lors de la toute dernière journée, un deuxième titre général pour l’un, trois couronnes de ligue pour l’autre, et toujours rien pour Piel.",
+   "## Le sacre d’Elie",
+   "Elie termine avec 38 victoires, 10 nuls et 22 défaites, 187 buts marqués et une différence de +38. Il s’offre la Ligue 2 (26 points), la Premier League (30 points, la meilleure performance d’une ligue cette saison) et la Serie A (26 points), pendant que ses deux autres équipes se contentent de la quatrième place en Ligue 1 et de la cinquième en Liga. C’est son deuxième titre général : la chèvre MPG à deux étoiles qu’il avait promis de se faire tatouer attend donc son artiste, et le groupe, ses photos.",
+   "## Dernière journée : le thriller",
+   "Pendant presque toute la saison, Elie a tenu la tête, jusqu’à compter 11 points d’avance après la 12e journée (107 à 96). Sylvain n’a mené seul que trois fois : après les journées 1, 7 et 8. Il a pourtant failli tout renverser. À la 13e journée, il a signé un 15 sur 15 parfait, cinq victoires en cinq ligues, pour revenir à égalité : 111 partout, à une journée de la fin. Mais pour le dernier tour, Elie a répondu avec 13 points contre 10. Trois points d’écart, et un titre qui change de camp.",
+   "Le duel direct résume bien la saison : sur leurs dix face-à-face, Elie en gagne six et Sylvain quatre. Elie a fait le grand chelem en Premier League et en Serie A (quatre victoires sur quatre), Sylvain a pris les deux manches de la Ligue 1. Ses revanches de la 13e journée (3-0 en Ligue 1, 4-0 en Liga) ont fait du bruit, mais pas assez.",
+   "## Sylvain, roi de ligue, prince du général",
+   "Consolation pour Sylvain : il décroche la Liga (28 points) et la Ligue 1 (27 points). Il termine avec la meilleure attaque de la saison (189 buts), la meilleure défense (136 encaissés) et la meilleure différence de buts (+53). Il manque simplement le trophée qui compte. En Ligue 1, il perd les deux premières journées contre Arsène, puis enchaîne 11 matchs sans défaite : l’excuse Rongier devra trouver un autre terrain. Avec ces deux titres, il passe à 15 couronnes de ligue au total.",
+   "## Le reste du peloton",
+   "Derrière, une égalité parfaite : Emile et Maxime finissent tous deux à 106 points. C’est Emile qui prend la troisième place, grâce à la différence de buts (+9 contre +8), soit un seul but d’écart. Emile avait ciblé la Liga et la Serie A : une deuxième place à deux points du titre pour l’une, une cinquième place pour l’autre. Maxime, lui, termine en trombe avec 12 points sur la dernière journée et rate le podium d’un souffle.",
+   "Maxime a aussi été l’homme des paradoxes. Ses joueurs ont marqué 155 buts réels, le plus gros total du groupe, mais seulement 18 buts MPG, alors que les sept autres en alignent entre 31 et 43. Il a aussi fait 16 nuls, un record de saison : Enzo, pourtant roi historique du nul, s’est contenté de 12. Les gros scores, on les doit plutôt à Piel (8-4 face à Maxime en Ligue 1, douze buts à eux deux) et à Elie (8-2 chez Piel en Ligue 2).",
+   "## Piel, un yoyo qui ne change pas de nom",
+   "Le surnom colle toujours : deuxième de la Premier League, troisième de la Liga, sixième en Ligue 1 et en Ligue 2, huitième et dernier en Serie A. Leader du général après la 3e journée, il termine cinquième (96 points) après avoir marqué zéro point sur la dernière journée, cinq défaites sur cinq. Lui qui était pourtant parti sur un 15/15 fin août. Il compte désormais 35 championnats disputés sans le moindre titre, et le bus sur les Champs-Élysées de Grenoble reste au garage.",
+   "## Du bas de tableau au pire bilan",
+   "Enzo finit sixième (87 points), avec une belle troisième place en Ligue 1 mais une septième place en Liga et en Premier League. Flo est septième (82 points), avec un grand écart : deuxième de la Serie A, à deux points d’Elie, mais dernier de la Premier League avec une seule victoire et 6 points. Quant à Arsène, qui avait affiché la victoire finale comme objectif, il termine huitième avec 71 points, soit 39 de moins que ses 110 de la saison dernière. En Liga, il n’a pris que 5 points : une victoire, deux nuls, onze défaites.",
+   "## Les notes, les buteurs, les chiffres",
+   "Quatre notes de 9,5 ont marqué la saison : Raphinha (chez Maxime, Liga, journée 14), Wirtz (chez Maxime, Premier League, journée 11), Hakimi (chez Enzo, Ligue 1, journée 9) et Bruno Fernandes (chez Emile, Premier League, journée 2). Au rayon des buts réels, Raphinha domine avec 17 buts, devant Malen et Mbappé (13 chacun). Au rayon des buts MPG, c’est Arda Güler qui règne (6 buts), devant Anthony Gordon (5). Raphinha n’en a inscrit aucun, ce qui reste un joli mystère.",
+   "Côté ambiance, 127 victoires à domicile pour 106 à l’extérieur, 47 nuls et 5 scores de 0-0 seulement. Les plus gros écarts atteignent sept buts, à deux reprises : le 8-1 d’Emile contre Piel en Premier League et le 7-0 de Sylvain contre Emile en Serie A, comme quoi Emile sait aussi bien donner que recevoir.",
+   "## Et maintenant ?",
+   "Au classement all-time, Sylvain garde la tête (830 points) mais Elie se rapproche (818, soit 12 points d’écart). Elie compte désormais deux titres généraux et Sylvain trois. Emile passe devant Piel pour la quatrième place all-time. Tout cela se rejoue dès demain : la saison 8 commence. Piel, tu peux commencer à graisser la chaîne du bus."
+  ]
+ }
 ]
