@@ -49,6 +49,13 @@ article p{font:18px/1.65 "Source Serif 4",Georgia,serif;max-width:64ch}
 .sel button{font:inherit;border:1px solid var(--ink);background:var(--card);color:var(--ink);padding:5px 11px;cursor:pointer}
 .sel button.on{background:var(--ink);color:var(--bg)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.h2h{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.h2h div{background:var(--card);border:1px solid var(--line);padding:12px 6px}
+.h2h b{display:block;font:28px "Archivo Black",Impact,sans-serif}
+.h2h span{font-size:13px;color:var(--mut)}
+.bar{display:flex;height:10px;margin:8px 0;background:var(--line)}
+.bar i{display:block}.ba{background:var(--hl)}.bn{background:var(--mut)}.bb{background:var(--ink)}
+.m.wrap{flex-wrap:wrap}.ctx{width:100%;color:var(--mut);font-size:13px}
 footer{color:var(--mut);font-size:13px;margin-top:30px}
 </style>
 </head>
@@ -83,9 +90,37 @@ var a=A.filter(function(x){return x.id==p})[0];
 if(a)return'<a class="back" href="#actualite">← Toutes les actualités</a><article><small>'+e(a.date)+'</small><h1>'+e(a.titre)+'</h1>'+a.corps.map(function(t,i){return'<p'+(i?"":' style="font-weight:600"')+'>'+e(t)+'</p>'}).join("")+'</article>';
 if(p!="actualite")return'<p>Page introuvable. <a href="#accueil">Accueil</a></p>';
 return'<h2>Actualité</h2><div class="list">'+(A.length?A.map(function(x){return'<a href="#'+e(x.id)+'"><b>'+e(x.titre)+'</b><small>'+e(x.date)+'</small></a>'}).join(""):"<p>Pas encore d’article.</p>")+'</div>'}
-function stats(){S.sts=S.sts||cur();var g=S.sts=="Global",h='<h2>Stats</h2>'+B(["Global"].concat(ks(D.saisons)),S.sts,"sts",SL),src;
+function allM(){if(D._m)return D._m;var o=[];ks(D.saisons).forEach(function(s){var L=D.saisons[s].ligues;Object.keys(L).forEach(function(l){var J=L[l].journees;Object.keys(J).forEach(function(j){J[j].forEach(function(m){o.push({s:s,l:l,j:+j,d:m.domicile,e:m.exterieur,a:m.score_dom,b:m.score_ext})})})})});
+o.sort(function(x,y){return y.s-x.s||y.j-x.j});return D._m=o}
+function MT(m){return e(m.d)+' <b>'+m.a+' – '+m.b+'</b> '+e(m.e)}
+function h2h(){
+var P=D.global.classement.map(function(r){return r.joueur}).sort(function(a,b){return a.localeCompare(b)});
+if(!S.ha||P.indexOf(S.ha)<0)S.ha=P[0];if(!S.hb||P.indexOf(S.hb)<0)S.hb=P[1];
+var LG={};allM().forEach(function(m){LG[m.l]=1});
+var h='<h3>Joueur 1</h3>'+B(P,S.ha,"ha")+'<h3>Joueur 2</h3>'+B(P,S.hb,"hb")+'<h3>Filtres</h3>'+B(["Toutes"].concat(ks(D.saisons)),S.hsn||"Toutes","hsn",function(v){return v=="Toutes"?"Toutes saisons":"Saison "+v})+B(["Toutes"].concat(Object.keys(LG)),S.hln||"Toutes","hln",function(v){return v=="Toutes"?"Toutes ligues":v});
+var A=S.ha,N=S.hb;
+if(A==N)return h+'<p>Choisis deux joueurs différents.</p>';
+var ms=allM().filter(function(m){return((m.d==A&&m.e==N)||(m.d==N&&m.e==A))&&(!S.hsn||S.hsn=="Toutes"||m.s==S.hsn)&&(!S.hln||S.hln=="Toutes"||m.l==S.hln)});
+if(!ms.length)return h+'<p>Aucun match entre ces deux joueurs avec ces filtres.</p>';
+var w=0,d=0,l=0,ga=0,gb=0,bw=null,bl=null,by={};
+ms.forEach(function(m){var a=m.d==A?m.a:m.b,b=m.d==A?m.b:m.a;ga+=a;gb+=b;var r=by[m.s]=by[m.s]||{n:0,w:0,d:0,l:0,a:0,b:0};r.n++;r.a+=a;r.b+=b;
+if(a>b){w++;r.w++;if(!bw||a-b>bw.k)bw={k:a-b,m:m}}else if(a<b){l++;r.l++;if(!bl||b-a>bl.k)bl={k:b-a,m:m}}else{d++;r.d++}});
+var f=function(x){return(x/ms.length).toFixed(1).replace(".",",")};
+h+='<h3>'+e(A)+' – '+e(N)+' · '+ms.length+' match'+(ms.length>1?"s":"")+'</h3><div class="h2h"><div><b>'+w+'</b><span>victoires '+e(A)+'</span></div><div><b>'+d+'</b><span>nuls</span></div><div><b>'+l+'</b><span>victoires '+e(N)+'</span></div></div>';
+h+='<div class="bar"><i class="ba" style="flex:'+w+'"></i><i class="bn" style="flex:'+d+'"></i><i class="bb" style="flex:'+l+'"></i></div>';
+h+='<p class="sub">Buts MPG : '+e(A)+' '+ga+' – '+gb+' '+e(N)+' (moyenne '+f(ga)+' – '+f(gb)+' par match)</p>';
+function rec(who,x){return x?'<p>Plus large victoire de '+e(who)+' : S'+x.m.s+' · '+e(x.m.l)+' · J'+x.m.j+' — '+MT(x.m)+'</p>':""}
+h+=rec(A,bw)+rec(N,bl);
+var ss=Object.keys(by).sort(function(x,y){return y-x});
+h+='<h3>Par saison</h3>'+T(["Saison","Matchs","V "+e(A),"N","V "+e(N),"Buts"],ss.map(function(s){var r=by[s];return["S"+s,r.n,r.w,r.d,r.l,r.a+" – "+r.b]}));
+h+='<h3>Derniers face-à-face</h3><div class="grid">'+ms.slice(0,12).map(function(m){return'<div class="m wrap"><span class="ctx">S'+m.s+' · '+e(m.l)+' · J'+m.j+'</span><span>'+MT(m)+'</span></div>'}).join("")+'</div>';
+return h}
+function stats(){S.stt=S.stt||"saison";
+var tabs=B(["saison","h2h"],S.stt,"stt",function(v){return v=="h2h"?"Head to head":"Saisons et classements"});
+if(S.stt=="h2h")return'<h2>Stats</h2>'+tabs+h2h();
+S.sts=S.sts||cur();var g=S.sts=="Global",h='<h2>Stats</h2>'+tabs+B(["Global"].concat(ks(D.saisons)),S.sts,"sts",SL),src;
 if(g)src=D.global;else{var c=D.saisons[S.sts],ls=["Cumul"].concat(Object.keys(c.ligues));if(ls.indexOf(S.stl)<0)S.stl="Cumul";h+=B(ls,S.stl,"stl");src=S.stl=="Cumul"?c.cumul:c.ligues[S.stl]}
-return h+'<h3>Classement</h3>'+CL(src.classement)+'<h3>Meilleurs buteurs (buts MPG)</h3>'+BUT(src.buteurs)+'<h3>Gardiens</h3>'+GAR(src.gardiens)+'<h3>Plus belles notes</h3>'+NOT(src.meilleures_notes)}
+return h+'<h3>Classement</h3>'+CL(src.classement)+'<h3>Meilleurs buteurs · buts MPG</h3>'+BUT(src.buteurs)+'<h3>Meilleurs buteurs · buts réels</h3>'+BUT(src.buteurs_reels||[])+'<h3>Gardiens</h3>'+GAR(src.gardiens)+'<h3>Plus belles notes</h3>'+NOT(src.meilleures_notes)}
 function palmares(){var ch=D.global.champions.slice().reverse(),tg={},tl={},ligs={};
 D.global.classement.forEach(function(r){tg[r.joueur]=0;tl[r.joueur]=0});
 ch.forEach(function(c){var fini=c.saison!=D.en_cours;if(fini&&c.cumul in tg)tg[c.cumul]++;for(var l in c.ligues){ligs[l]=1;if(fini&&c.ligues[l] in tl)tl[c.ligues[l]]++}});
@@ -93,7 +128,9 @@ var L=Object.keys(ligs);
 var h='<h2>Palmarès</h2><h3>Grands champions (classement cumulé)</h3>'+T(["Saison","Champion"].concat(L.map(e)),ch.map(function(c){return[c.saison+(c.saison==D.en_cours?" (en cours)":""),"<b>"+e(c.cumul)+"</b>"].concat(L.map(function(l){return e(c.ligues[l]||"–")}))}));
 var pl=Object.keys(tg).sort(function(a,b){return tg[b]-tg[a]||tl[b]-tl[a]});
 h+='<h3>Salle des trophées</h3><p class="sub">Saisons terminées uniquement</p>'+T(["#","Joueur","Titres généraux","Titres de ligue"],pl.map(function(j,i){return[i+1,e(j),"<b>"+tg[j]+"</b>",tl[j]]}),1);
-return h+'<h2>Hall of fame</h2><h3>Meilleurs buteurs de tous les temps</h3>'+BUT(D.global.buteurs)+'<h3>Plus belles notes</h3>'+NOT(D.global.meilleures_notes)+'<h3>Meilleurs gardiens (10 matchs minimum)</h3>'+GAR(D.global.gardiens)}
+var lg=Object.keys(D.global.ligues||{});
+if(lg.length){if(lg.indexOf(S.pl)<0)S.pl=lg[0];h+='<h2>Stats par championnat</h2><p class="sub">Cumul de toutes les saisons</p>'+B(lg,S.pl,"pl")+CL(D.global.ligues[S.pl].classement)}
+return h+'<h2>Hall of fame</h2><h3>Meilleurs buteurs de tous les temps · buts MPG</h3>'+BUT(D.global.buteurs)+'<h3>Meilleurs buteurs de tous les temps · buts réels</h3>'+BUT(D.global.buteurs_reels||[])+'<h3>Plus belles notes</h3>'+NOT(D.global.meilleures_notes)+'<h3>Meilleurs gardiens (10 matchs minimum)</h3>'+GAR(D.global.gardiens)}
 function historique(){S.hs=S.hs||cur();var c=D.saisons[S.hs],ls=["Cumul"].concat(Object.keys(c.ligues));if(ls.indexOf(S.hl)<0)S.hl="Cumul";
 var h='<h2>Historique</h2>'+B(ks(D.saisons),S.hs,"hs",SL)+B(ls,S.hl,"hl");
 if(S.hl=="Cumul")return h+CL(c.cumul.classement);
