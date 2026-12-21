@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-18 18:01",
+ "genere_le": "2026-12-21 11:26",
  "en_cours": "8",
  "saisons": {
   "1": {
@@ -32140,102 +32140,111 @@
     "classement": [
      {
       "rang": 1,
-      "joueur": "Emile",
-      "pts": 8,
-      "j": 4,
-      "v": 2,
-      "n": 2,
-      "d": 0,
-      "bp": 6,
-      "bc": 4,
-      "diff": 2
+      "joueur": "Sylvain",
+      "pts": 10,
+      "j": 5,
+      "v": 3,
+      "n": 1,
+      "d": 1,
+      "bp": 24,
+      "bc": 19,
+      "diff": 5
      },
      {
       "rang": 2,
-      "joueur": "Flo",
-      "pts": 7,
-      "j": 4,
+      "joueur": "Maxime",
+      "pts": 8,
+      "j": 5,
       "v": 2,
-      "n": 1,
+      "n": 2,
       "d": 1,
-      "bp": 12,
-      "bc": 6,
-      "diff": 6
+      "bp": 11,
+      "bc": 10,
+      "diff": 1
      },
      {
       "rang": 3,
-      "joueur": "Sylvain",
-      "pts": 7,
-      "j": 4,
+      "joueur": "Emile",
+      "pts": 8,
+      "j": 5,
       "v": 2,
-      "n": 1,
-      "d": 1,
-      "bp": 19,
-      "bc": 15,
-      "diff": 4
-     },
-     {
-      "rang": 4,
-      "joueur": "Arsène",
-      "pts": 7,
-      "j": 4,
-      "v": 2,
-      "n": 1,
+      "n": 2,
       "d": 1,
       "bp": 10,
       "bc": 9,
       "diff": 1
      },
      {
+      "rang": 4,
+      "joueur": "Flo",
+      "pts": 7,
+      "j": 5,
+      "v": 2,
+      "n": 1,
+      "d": 2,
+      "bp": 14,
+      "bc": 10,
+      "diff": 4
+     },
+     {
       "rang": 5,
-      "joueur": "Maxime",
-      "pts": 5,
-      "j": 4,
-      "v": 1,
-      "n": 2,
-      "d": 1,
-      "bp": 9,
-      "bc": 9,
+      "joueur": "Arsène",
+      "pts": 7,
+      "j": 5,
+      "v": 2,
+      "n": 1,
+      "d": 2,
+      "bp": 11,
+      "bc": 11,
       "diff": 0
      },
      {
       "rang": 6,
-      "joueur": "Elie",
-      "pts": 4,
-      "j": 4,
-      "v": 1,
-      "n": 1,
-      "d": 2,
-      "bp": 7,
-      "bc": 12,
-      "diff": -5
+      "joueur": "Piel",
+      "pts": 6,
+      "j": 5,
+      "v": 2,
+      "n": 0,
+      "d": 3,
+      "bp": 13,
+      "bc": 14,
+      "diff": -1
      },
      {
       "rang": 7,
-      "joueur": "Piel",
-      "pts": 3,
-      "j": 4,
-      "v": 1,
+      "joueur": "Enzo",
+      "pts": 6,
+      "j": 5,
+      "v": 2,
       "n": 0,
       "d": 3,
-      "bp": 9,
-      "bc": 12,
+      "bp": 18,
+      "bc": 21,
       "diff": -3
      },
      {
       "rang": 8,
-      "joueur": "Enzo",
-      "pts": 3,
-      "j": 4,
+      "joueur": "Elie",
+      "pts": 4,
+      "j": 5,
       "v": 1,
-      "n": 0,
+      "n": 1,
       "d": 3,
-      "bp": 14,
-      "bc": 19,
-      "diff": -5
+      "bp": 9,
+      "bc": 16,
+      "diff": -7
      }
     ],
     "buteurs": [
+     {
+      "joueur_foot": "Lautaro Martínez",
+      "poste": "Attaquant",
+      "manager": "Sylvain",
+      "buts_mpg": 1,
+      "buts_reels": 2,
+      "note_moy": 7.0,
+      "matchs": 2
+     },
      {
       "joueur_foot": "Arthylio Nade",
       "poste": "Attaquant",
@@ -32243,6 +32252,15 @@
       "buts_mpg": 1,
       "buts_reels": 0,
       "note_moy": 6.0,
+      "matchs": 1
+     },
+     {
+      "joueur_foot": "Bremer",
+      "poste": "Défenseur",
+      "manager": "Piel",
+      "buts_mpg": 1,
+      "buts_reels": 0,
+      "note_moy": 8.0,
       "matchs": 1
      },
      {
@@ -32352,27 +32370,18 @@
       "buts_reels": 0,
       "note_moy": 6.5,
       "matchs": 1
-     },
-     {
-      "joueur_foot": "Malick Thiaw",
-      "poste": "Défenseur",
-      "manager": "Flo",
-      "buts_mpg": 1,
-      "buts_reels": 0,
-      "note_moy": 7.5,
-      "matchs": 1
-     },
-     {
-      "joueur_foot": "Moisés Caicedo",
-      "poste": "Milieu",
-      "manager": "Sylvain",
-      "buts_mpg": 1,
-      "buts_reels": 0,
-      "note_moy": 6.0,
-      "matchs": 1
      }
     ],
     "buteurs_reels": [
+     {
+      "joueur_foot": "Nicolò Barella",
+      "poste": "Milieu",
+      "manager": "Enzo",
+      "buts_mpg": 0,
+      "buts_reels": 3,
+      "note_moy": 7.5,
+      "matchs": 2
+     },
      {
       "joueur_foot": "Toni Martínez",
       "poste": "Attaquant",
@@ -32381,6 +32390,24 @@
       "buts_reels": 3,
       "note_moy": 8.0,
       "matchs": 1
+     },
+     {
+      "joueur_foot": "Lautaro Martínez",
+      "poste": "Attaquant",
+      "manager": "Sylvain",
+      "buts_mpg": 1,
+      "buts_reels": 2,
+      "note_moy": 7.0,
+      "matchs": 2
+     },
+     {
+      "joueur_foot": "Christian Pulisic",
+      "poste": "Attaquant",
+      "manager": "Elie",
+      "buts_mpg": 0,
+      "buts_reels": 2,
+      "note_moy": 6.75,
+      "matchs": 2
      },
      {
       "joueur_foot": "Fermín López",
@@ -32410,15 +32437,6 @@
       "matchs": 1
      },
      {
-      "joueur_foot": "Lautaro Martínez",
-      "poste": "Attaquant",
-      "manager": "Sylvain",
-      "buts_mpg": 0,
-      "buts_reels": 2,
-      "note_moy": 7.5,
-      "matchs": 1
-     },
-     {
       "joueur_foot": "Martin Ødegaard",
       "poste": "Milieu",
       "manager": "Maxime",
@@ -32428,6 +32446,24 @@
       "matchs": 1
      },
      {
+      "joueur_foot": "Mattia Zaccagni",
+      "poste": "Milieu",
+      "manager": "Sylvain",
+      "buts_mpg": 0,
+      "buts_reels": 2,
+      "note_moy": 6.75,
+      "matchs": 2
+     },
+     {
+      "joueur_foot": "Nick Woltemade",
+      "poste": "Attaquant",
+      "manager": "Elie",
+      "buts_mpg": 0,
+      "buts_reels": 2,
+      "note_moy": 5.75,
+      "matchs": 2
+     },
+     {
       "joueur_foot": "Nicolas Jackson",
       "poste": "Attaquant",
       "manager": "Enzo",
@@ -32435,6 +32471,24 @@
       "buts_reels": 2,
       "note_moy": 9.0,
       "matchs": 1
+     },
+     {
+      "joueur_foot": "Nikola Krstovic",
+      "poste": "Attaquant",
+      "manager": "Maxime",
+      "buts_mpg": 0,
+      "buts_reels": 2,
+      "note_moy": 6.75,
+      "matchs": 2
+     },
+     {
+      "joueur_foot": "Scott McTominay",
+      "poste": "Milieu",
+      "manager": "Sylvain",
+      "buts_mpg": 0,
+      "buts_reels": 2,
+      "note_moy": 7.25,
+      "matchs": 2
      },
      {
       "joueur_foot": "Abdel Hbouch",
@@ -32453,60 +32507,6 @@
       "buts_reels": 1,
       "note_moy": 8.0,
       "matchs": 1
-     },
-     {
-      "joueur_foot": "Alejandro Grimaldo",
-      "poste": "Défenseur",
-      "manager": "Enzo",
-      "buts_mpg": 0,
-      "buts_reels": 1,
-      "note_moy": 6.0,
-      "matchs": 1
-     },
-     {
-      "joueur_foot": "Arda Güler",
-      "poste": "Milieu",
-      "manager": "Flo",
-      "buts_mpg": 0,
-      "buts_reels": 1,
-      "note_moy": 8.5,
-      "matchs": 1
-     },
-     {
-      "joueur_foot": "Arnaut Danjuma",
-      "poste": "Attaquant",
-      "manager": "Elie",
-      "buts_mpg": 0,
-      "buts_reels": 1,
-      "note_moy": 6.0,
-      "matchs": 1
-     },
-     {
-      "joueur_foot": "Bruno Guimarães",
-      "poste": "Milieu",
-      "manager": "Flo",
-      "buts_mpg": 0,
-      "buts_reels": 1,
-      "note_moy": 6.0,
-      "matchs": 1
-     },
-     {
-      "joueur_foot": "Bryan Mbeumo",
-      "poste": "Attaquant",
-      "manager": "Emile",
-      "buts_mpg": 0,
-      "buts_reels": 1,
-      "note_moy": 6.0,
-      "matchs": 1
-     },
-     {
-      "joueur_foot": "Charalampos Kostoulas",
-      "poste": "Attaquant",
-      "manager": "Maxime",
-      "buts_mpg": 0,
-      "buts_reels": 1,
-      "note_moy": 6.0,
-      "matchs": 1
      }
     ],
     "gardiens": [],
@@ -32521,6 +32521,14 @@
      },
      {
       "journee": 1,
+      "joueur": "Emile",
+      "joueur_foot": "Johan Manzambi",
+      "poste": "Milieu",
+      "note_finale": 8.5,
+      "buts_mpg": 0
+     },
+     {
+      "journee": 1,
       "joueur": "Arsène",
       "joueur_foot": "Dan Burn",
       "poste": "Défenseur",
@@ -32528,9 +32536,25 @@
       "buts_mpg": 1
      },
      {
-      "journee": 1,
+      "journee": 2,
       "joueur": "Emile",
-      "joueur_foot": "Johan Manzambi",
+      "joueur_foot": "Gustav Isaksen",
+      "poste": "Milieu",
+      "note_finale": 8.5,
+      "buts_mpg": 0
+     },
+     {
+      "journee": 2,
+      "joueur": "Enzo",
+      "joueur_foot": "Nicolò Barella",
+      "poste": "Milieu",
+      "note_finale": 8.5,
+      "buts_mpg": 0
+     },
+     {
+      "journee": 2,
+      "joueur": "Piel",
+      "joueur_foot": "Nico Paz",
       "poste": "Milieu",
       "note_finale": 8.5,
       "buts_mpg": 0
@@ -32553,30 +32577,6 @@
      },
      {
       "journee": 1,
-      "joueur": "Piel",
-      "joueur_foot": "Adrien Lebeau",
-      "poste": "Milieu",
-      "note_finale": 8.0,
-      "buts_mpg": 0
-     },
-     {
-      "journee": 1,
-      "joueur": "Piel",
-      "joueur_foot": "Mikel Oyarzabal",
-      "poste": "Attaquant",
-      "note_finale": 8.0,
-      "buts_mpg": 0
-     },
-     {
-      "journee": 1,
-      "joueur": "Enzo",
-      "joueur_foot": "John McGinn",
-      "poste": "Milieu",
-      "note_finale": 8.0,
-      "buts_mpg": 0
-     },
-     {
-      "journee": 1,
       "joueur": "Maxime",
       "joueur_foot": "Caoimhín Kelleher",
       "poste": "Gardien",
@@ -32585,9 +32585,9 @@
      },
      {
       "journee": 1,
-      "joueur": "Enzo",
-      "joueur_foot": "Fermín López",
-      "poste": "Milieu",
+      "joueur": "Sylvain",
+      "joueur_foot": "Karim Adeyemi",
+      "poste": "Attaquant",
       "note_finale": 8.0,
       "buts_mpg": 0
      }
@@ -34053,103 +34053,103 @@
      ]
     },
     "Serie A": {
-     "derniere_journee": 1,
+     "derniere_journee": 2,
      "classement": [
       {
        "rang": 1,
        "joueur": "Sylvain",
-       "pts": 3,
-       "j": 1,
-       "v": 1,
+       "pts": 6,
+       "j": 2,
+       "v": 2,
        "n": 0,
        "d": 0,
-       "bp": 5,
-       "bc": 2,
-       "diff": 3
+       "bp": 10,
+       "bc": 6,
+       "diff": 4
       },
       {
        "rang": 2,
-       "joueur": "Elie",
-       "pts": 3,
-       "j": 1,
+       "joueur": "Maxime",
+       "pts": 4,
+       "j": 2,
        "v": 1,
-       "n": 0,
+       "n": 1,
        "d": 0,
        "bp": 4,
-       "bc": 2,
-       "diff": 2
+       "bc": 3,
+       "diff": 1
       },
       {
        "rang": 3,
-       "joueur": "Flo",
-       "pts": 1,
-       "j": 1,
-       "v": 0,
-       "n": 1,
-       "d": 0,
-       "bp": 2,
-       "bc": 2,
+       "joueur": "Elie",
+       "pts": 3,
+       "j": 2,
+       "v": 1,
+       "n": 0,
+       "d": 1,
+       "bp": 6,
+       "bc": 6,
        "diff": 0
       },
       {
        "rang": 4,
-       "joueur": "Maxime",
-       "pts": 1,
-       "j": 1,
-       "v": 0,
-       "n": 1,
-       "d": 0,
-       "bp": 2,
-       "bc": 2,
+       "joueur": "Piel",
+       "pts": 3,
+       "j": 2,
+       "v": 1,
+       "n": 0,
+       "d": 1,
+       "bp": 6,
+       "bc": 6,
        "diff": 0
       },
       {
        "rang": 5,
-       "joueur": "Arsène",
-       "pts": 1,
-       "j": 1,
-       "v": 0,
-       "n": 1,
-       "d": 0,
-       "bp": 0,
-       "bc": 0,
-       "diff": 0
+       "joueur": "Enzo",
+       "pts": 3,
+       "j": 2,
+       "v": 1,
+       "n": 0,
+       "d": 1,
+       "bp": 6,
+       "bc": 7,
+       "diff": -1
       },
       {
        "rang": 6,
        "joueur": "Emile",
        "pts": 1,
-       "j": 1,
+       "j": 2,
        "v": 0,
        "n": 1,
-       "d": 0,
-       "bp": 0,
-       "bc": 0,
-       "diff": 0
+       "d": 1,
+       "bp": 4,
+       "bc": 5,
+       "diff": -1
       },
       {
        "rang": 7,
-       "joueur": "Piel",
-       "pts": 0,
-       "j": 1,
+       "joueur": "Arsène",
+       "pts": 1,
+       "j": 2,
        "v": 0,
-       "n": 0,
+       "n": 1,
        "d": 1,
-       "bp": 2,
-       "bc": 4,
-       "diff": -2
+       "bp": 1,
+       "bc": 2,
+       "diff": -1
       },
       {
        "rang": 8,
-       "joueur": "Enzo",
-       "pts": 0,
-       "j": 1,
+       "joueur": "Flo",
+       "pts": 1,
+       "j": 2,
        "v": 0,
-       "n": 0,
+       "n": 1,
        "d": 1,
-       "bp": 2,
-       "bc": 5,
-       "diff": -3
+       "bp": 4,
+       "bc": 6,
+       "diff": -2
       }
      ],
      "journees": {
@@ -34178,6 +34178,32 @@
         "score_dom": 4,
         "score_ext": 2
        }
+      ],
+      "2": [
+       {
+        "domicile": "Enzo",
+        "exterieur": "Elie",
+        "score_dom": 4,
+        "score_ext": 2
+       },
+       {
+        "domicile": "Piel",
+        "exterieur": "Flo",
+        "score_dom": 4,
+        "score_ext": 2
+       },
+       {
+        "domicile": "Maxime",
+        "exterieur": "Arsène",
+        "score_dom": 2,
+        "score_ext": 1
+       },
+       {
+        "domicile": "Emile",
+        "exterieur": "Sylvain",
+        "score_dom": 4,
+        "score_ext": 5
+       }
       ]
      },
      "buteurs": [
@@ -34185,18 +34211,99 @@
        "joueur_foot": "Lautaro Martínez",
        "poste": "Attaquant",
        "manager": "Sylvain",
-       "buts_mpg": 0,
+       "buts_mpg": 1,
        "buts_reels": 2,
+       "note_moy": 7.0,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Bremer",
+       "poste": "Défenseur",
+       "manager": "Piel",
+       "buts_mpg": 1,
+       "buts_reels": 0,
+       "note_moy": 8.0,
+       "matchs": 1
+      },
+      {
+       "joueur_foot": "Manuel Akanji",
+       "poste": "Défenseur",
+       "manager": "Enzo",
+       "buts_mpg": 1,
+       "buts_reels": 0,
        "note_moy": 7.5,
        "matchs": 1
+      },
+      {
+       "joueur_foot": "Nicolò Barella",
+       "poste": "Milieu",
+       "manager": "Enzo",
+       "buts_mpg": 0,
+       "buts_reels": 3,
+       "note_moy": 7.5,
+       "matchs": 2
       },
       {
        "joueur_foot": "Christian Pulisic",
        "poste": "Attaquant",
        "manager": "Elie",
        "buts_mpg": 0,
+       "buts_reels": 2,
+       "note_moy": 6.75,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Mattia Zaccagni",
+       "poste": "Milieu",
+       "manager": "Sylvain",
+       "buts_mpg": 0,
+       "buts_reels": 2,
+       "note_moy": 6.75,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Nick Woltemade",
+       "poste": "Attaquant",
+       "manager": "Elie",
+       "buts_mpg": 0,
+       "buts_reels": 2,
+       "note_moy": 5.75,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Nikola Krstovic",
+       "poste": "Attaquant",
+       "manager": "Maxime",
+       "buts_mpg": 0,
+       "buts_reels": 2,
+       "note_moy": 6.75,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Scott McTominay",
+       "poste": "Milieu",
+       "manager": "Sylvain",
+       "buts_mpg": 0,
+       "buts_reels": 2,
+       "note_moy": 7.25,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Akor Adams",
+       "poste": "Attaquant",
+       "manager": "Flo",
+       "buts_mpg": 0,
        "buts_reels": 1,
-       "note_moy": 6.5,
+       "note_moy": 5.5,
+       "matchs": 1
+      },
+      {
+       "joueur_foot": "Antonio Raimondo",
+       "poste": "Attaquant",
+       "manager": "Sylvain",
+       "buts_mpg": 0,
+       "buts_reels": 1,
+       "note_moy": 6.0,
        "matchs": 1
       },
       {
@@ -34206,6 +34313,15 @@
        "buts_mpg": 0,
        "buts_reels": 1,
        "note_moy": 6.5,
+       "matchs": 1
+      },
+      {
+       "joueur_foot": "Davide Frattesi",
+       "poste": "Milieu",
+       "manager": "Flo",
+       "buts_mpg": 0,
+       "buts_reels": 1,
+       "note_moy": 7.0,
        "matchs": 1
       },
       {
@@ -34224,116 +34340,89 @@
        "buts_mpg": 0,
        "buts_reels": 1,
        "note_moy": 7.5,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Farès Ghedjemis",
-       "poste": "Milieu",
-       "manager": "Elie",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 7.0,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Giovanni Simeone",
-       "poste": "Attaquant",
-       "manager": "Enzo",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 6.0,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Jacobo Ramón",
-       "poste": "Défenseur",
-       "manager": "Piel",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 7.5,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Mattia Zaccagni",
-       "poste": "Milieu",
-       "manager": "Sylvain",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 6.5,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Nick Woltemade",
-       "poste": "Attaquant",
-       "manager": "Elie",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 5.0,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Nicolò Barella",
-       "poste": "Milieu",
-       "manager": "Enzo",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 6.5,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Nikola Krstovic",
-       "poste": "Attaquant",
-       "manager": "Maxime",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 7.0,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Romano Schmid",
-       "poste": "Milieu",
-       "manager": "Sylvain",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 7.0,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Scott McTominay",
-       "poste": "Milieu",
-       "manager": "Sylvain",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 7.5,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Tijjani Noslin",
-       "poste": "Attaquant",
-       "manager": "Flo",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 6.0,
        "matchs": 1
       }
      ],
      "buteurs_reels": [
       {
+       "joueur_foot": "Nicolò Barella",
+       "poste": "Milieu",
+       "manager": "Enzo",
+       "buts_mpg": 0,
+       "buts_reels": 3,
+       "note_moy": 7.5,
+       "matchs": 2
+      },
+      {
        "joueur_foot": "Lautaro Martínez",
        "poste": "Attaquant",
        "manager": "Sylvain",
-       "buts_mpg": 0,
+       "buts_mpg": 1,
        "buts_reels": 2,
-       "note_moy": 7.5,
-       "matchs": 1
+       "note_moy": 7.0,
+       "matchs": 2
       },
       {
        "joueur_foot": "Christian Pulisic",
        "poste": "Attaquant",
        "manager": "Elie",
        "buts_mpg": 0,
+       "buts_reels": 2,
+       "note_moy": 6.75,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Mattia Zaccagni",
+       "poste": "Milieu",
+       "manager": "Sylvain",
+       "buts_mpg": 0,
+       "buts_reels": 2,
+       "note_moy": 6.75,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Nick Woltemade",
+       "poste": "Attaquant",
+       "manager": "Elie",
+       "buts_mpg": 0,
+       "buts_reels": 2,
+       "note_moy": 5.75,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Nikola Krstovic",
+       "poste": "Attaquant",
+       "manager": "Maxime",
+       "buts_mpg": 0,
+       "buts_reels": 2,
+       "note_moy": 6.75,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Scott McTominay",
+       "poste": "Milieu",
+       "manager": "Sylvain",
+       "buts_mpg": 0,
+       "buts_reels": 2,
+       "note_moy": 7.25,
+       "matchs": 2
+      },
+      {
+       "joueur_foot": "Akor Adams",
+       "poste": "Attaquant",
+       "manager": "Flo",
+       "buts_mpg": 0,
        "buts_reels": 1,
-       "note_moy": 6.5,
+       "note_moy": 5.5,
+       "matchs": 1
+      },
+      {
+       "joueur_foot": "Antonio Raimondo",
+       "poste": "Attaquant",
+       "manager": "Sylvain",
+       "buts_mpg": 0,
+       "buts_reels": 1,
+       "note_moy": 6.0,
        "matchs": 1
       },
       {
@@ -34343,6 +34432,15 @@
        "buts_mpg": 0,
        "buts_reels": 1,
        "note_moy": 6.5,
+       "matchs": 1
+      },
+      {
+       "joueur_foot": "Davide Frattesi",
+       "poste": "Milieu",
+       "manager": "Flo",
+       "buts_mpg": 0,
+       "buts_reels": 1,
+       "note_moy": 7.0,
        "matchs": 1
       },
       {
@@ -34373,90 +34471,50 @@
        "matchs": 1
       },
       {
-       "joueur_foot": "Giovanni Simeone",
+       "joueur_foot": "Francesco Pio Esposito",
        "poste": "Attaquant",
-       "manager": "Enzo",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 6.0,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Jacobo Ramón",
-       "poste": "Défenseur",
-       "manager": "Piel",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 7.5,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Mattia Zaccagni",
-       "poste": "Milieu",
-       "manager": "Sylvain",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 6.5,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Nick Woltemade",
-       "poste": "Attaquant",
-       "manager": "Elie",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 5.0,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Nicolò Barella",
-       "poste": "Milieu",
-       "manager": "Enzo",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 6.5,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Nikola Krstovic",
-       "poste": "Attaquant",
-       "manager": "Maxime",
+       "manager": "Emile",
        "buts_mpg": 0,
        "buts_reels": 1,
        "note_moy": 7.0,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Romano Schmid",
-       "poste": "Milieu",
-       "manager": "Sylvain",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 7.0,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Scott McTominay",
-       "poste": "Milieu",
-       "manager": "Sylvain",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 7.5,
-       "matchs": 1
-      },
-      {
-       "joueur_foot": "Tijjani Noslin",
-       "poste": "Attaquant",
-       "manager": "Flo",
-       "buts_mpg": 0,
-       "buts_reels": 1,
-       "note_moy": 6.0,
        "matchs": 1
       }
      ],
      "gardiens": [],
      "meilleures_notes": [
       {
+       "journee": 2,
+       "joueur": "Piel",
+       "joueur_foot": "Nico Paz",
+       "poste": "Milieu",
+       "note_finale": 8.5,
+       "buts_mpg": 0
+      },
+      {
+       "journee": 2,
+       "joueur": "Emile",
+       "joueur_foot": "Gustav Isaksen",
+       "poste": "Milieu",
+       "note_finale": 8.5,
+       "buts_mpg": 0
+      },
+      {
+       "journee": 2,
+       "joueur": "Enzo",
+       "joueur_foot": "Nicolò Barella",
+       "poste": "Milieu",
+       "note_finale": 8.5,
+       "buts_mpg": 0
+      },
+      {
+       "journee": 2,
+       "joueur": "Piel",
+       "joueur_foot": "Bremer",
+       "poste": "Défenseur",
+       "note_finale": 8.0,
+       "buts_mpg": 1
+      },
+      {
        "journee": 1,
        "joueur": "Sylvain",
        "joueur_foot": "Scott McTominay",
@@ -34469,14 +34527,6 @@
        "joueur": "Sylvain",
        "joueur_foot": "Lautaro Martínez",
        "poste": "Attaquant",
-       "note_finale": 7.5,
-       "buts_mpg": 0
-      },
-      {
-       "journee": 1,
-       "joueur": "Piel",
-       "joueur_foot": "Jacobo Ramón",
-       "poste": "Défenseur",
        "note_finale": 7.5,
        "buts_mpg": 0
       },
@@ -34489,51 +34539,27 @@
        "buts_mpg": 0
       },
       {
+       "journee": 2,
+       "joueur": "Enzo",
+       "joueur_foot": "Manuel Akanji",
+       "poste": "Défenseur",
+       "note_finale": 7.5,
+       "buts_mpg": 1
+      },
+      {
        "journee": 1,
-       "joueur": "Elie",
-       "joueur_foot": "Eljif Elmas",
-       "poste": "Milieu",
+       "joueur": "Piel",
+       "joueur_foot": "Jacobo Ramón",
+       "poste": "Défenseur",
        "note_finale": 7.5,
        "buts_mpg": 0
       },
       {
        "journee": 1,
-       "joueur": "Flo",
-       "joueur_foot": "Arijanet Muric",
-       "poste": "Gardien",
-       "note_finale": 7.0,
-       "buts_mpg": 0
-      },
-      {
-       "journee": 1,
-       "joueur": "Sylvain",
-       "joueur_foot": "Romano Schmid",
-       "poste": "Milieu",
-       "note_finale": 7.0,
-       "buts_mpg": 0
-      },
-      {
-       "journee": 1,
-       "joueur": "Maxime",
-       "joueur_foot": "Álex Valle",
-       "poste": "Défenseur",
-       "note_finale": 7.0,
-       "buts_mpg": 0
-      },
-      {
-       "journee": 1,
-       "joueur": "Piel",
-       "joueur_foot": "Donyell Malen",
-       "poste": "Attaquant",
-       "note_finale": 7.0,
-       "buts_mpg": 0
-      },
-      {
-       "journee": 1,
        "joueur": "Elie",
-       "joueur_foot": "Farès Ghedjemis",
+       "joueur_foot": "Eljif Elmas",
        "poste": "Milieu",
-       "note_finale": 7.0,
+       "note_finale": 7.5,
        "buts_mpg": 0
       }
      ]
@@ -34546,98 +34572,98 @@
    {
     "rang": 1,
     "joueur": "Sylvain",
-    "pts": 838,
-    "j": 494,
-    "v": 250,
+    "pts": 841,
+    "j": 495,
+    "v": 251,
     "n": 88,
     "d": 156,
-    "bp": 1369,
-    "bc": 1046,
-    "diff": 323
+    "bp": 1374,
+    "bc": 1050,
+    "diff": 324
    },
    {
     "rang": 2,
     "joueur": "Elie",
     "pts": 822,
-    "j": 494,
+    "j": 495,
     "v": 247,
     "n": 81,
-    "d": 166,
-    "bp": 1237,
-    "bc": 1006,
-    "diff": 231
+    "d": 167,
+    "bp": 1239,
+    "bc": 1010,
+    "diff": 229
    },
    {
     "rang": 3,
     "joueur": "Maxime",
-    "pts": 720,
-    "j": 494,
-    "v": 212,
+    "pts": 723,
+    "j": 495,
+    "v": 213,
     "n": 84,
     "d": 198,
-    "bp": 1149,
-    "bc": 1121,
-    "diff": 28
+    "bp": 1151,
+    "bc": 1122,
+    "diff": 29
    },
    {
     "rang": 4,
     "joueur": "Emile",
     "pts": 672,
-    "j": 494,
+    "j": 495,
     "v": 191,
     "n": 99,
-    "d": 204,
-    "bp": 1033,
-    "bc": 1081,
-    "diff": -48
+    "d": 205,
+    "bp": 1037,
+    "bc": 1086,
+    "diff": -49
    },
    {
     "rang": 5,
     "joueur": "Piel",
-    "pts": 660,
-    "j": 494,
-    "v": 188,
+    "pts": 663,
+    "j": 495,
+    "v": 189,
     "n": 96,
     "d": 210,
-    "bp": 1034,
-    "bc": 1115,
-    "diff": -81
+    "bp": 1038,
+    "bc": 1117,
+    "diff": -79
    },
    {
     "rang": 6,
     "joueur": "Enzo",
-    "pts": 648,
-    "j": 494,
-    "v": 182,
+    "pts": 651,
+    "j": 495,
+    "v": 183,
     "n": 102,
     "d": 210,
-    "bp": 1034,
-    "bc": 1130,
-    "diff": -96
+    "bp": 1038,
+    "bc": 1132,
+    "diff": -94
    },
    {
     "rang": 7,
     "joueur": "Arsène",
     "pts": 621,
-    "j": 494,
+    "j": 495,
     "v": 182,
     "n": 75,
-    "d": 237,
-    "bp": 1005,
-    "bc": 1180,
-    "diff": -175
+    "d": 238,
+    "bp": 1006,
+    "bc": 1182,
+    "diff": -176
    },
    {
     "rang": 8,
     "joueur": "Flo",
     "pts": 591,
-    "j": 494,
+    "j": 495,
     "v": 168,
     "n": 87,
-    "d": 239,
-    "bp": 923,
-    "bc": 1105,
-    "diff": -182
+    "d": 240,
+    "bp": 925,
+    "bc": 1109,
+    "diff": -184
    }
   ],
   "ligues": {
@@ -35046,98 +35072,98 @@
      {
       "rang": 1,
       "joueur": "Sylvain",
-      "pts": 168,
-      "j": 99,
-      "v": 49,
+      "pts": 171,
+      "j": 100,
+      "v": 50,
       "n": 21,
       "d": 29,
-      "bp": 268,
-      "bc": 188,
-      "diff": 80
+      "bp": 273,
+      "bc": 192,
+      "diff": 81
      },
      {
       "rang": 2,
       "joueur": "Elie",
       "pts": 164,
-      "j": 99,
+      "j": 100,
       "v": 49,
       "n": 17,
-      "d": 33,
-      "bp": 242,
-      "bc": 205,
-      "diff": 37
+      "d": 34,
+      "bp": 244,
+      "bc": 209,
+      "diff": 35
      },
      {
       "rang": 3,
       "joueur": "Maxime",
-      "pts": 148,
-      "j": 99,
-      "v": 43,
+      "pts": 151,
+      "j": 100,
+      "v": 44,
       "n": 19,
       "d": 37,
-      "bp": 220,
-      "bc": 202,
-      "diff": 18
+      "bp": 222,
+      "bc": 203,
+      "diff": 19
      },
      {
       "rang": 4,
       "joueur": "Arsène",
       "pts": 138,
-      "j": 99,
+      "j": 100,
       "v": 41,
       "n": 15,
-      "d": 43,
-      "bp": 194,
-      "bc": 212,
-      "diff": -18
+      "d": 44,
+      "bp": 195,
+      "bc": 214,
+      "diff": -19
      },
      {
       "rang": 5,
       "joueur": "Piel",
-      "pts": 130,
-      "j": 99,
-      "v": 36,
+      "pts": 133,
+      "j": 100,
+      "v": 37,
       "n": 22,
       "d": 41,
-      "bp": 188,
-      "bc": 199,
-      "diff": -11
+      "bp": 192,
+      "bc": 201,
+      "diff": -9
      },
      {
       "rang": 6,
       "joueur": "Emile",
       "pts": 129,
-      "j": 99,
+      "j": 100,
       "v": 36,
       "n": 21,
-      "d": 42,
-      "bp": 197,
-      "bc": 227,
-      "diff": -30
+      "d": 43,
+      "bp": 201,
+      "bc": 232,
+      "diff": -31
      },
      {
       "rang": 7,
       "joueur": "Flo",
       "pts": 122,
-      "j": 99,
+      "j": 100,
       "v": 35,
       "n": 17,
-      "d": 47,
-      "bp": 174,
-      "bc": 206,
-      "diff": -32
+      "d": 48,
+      "bp": 176,
+      "bc": 210,
+      "diff": -34
      },
      {
       "rang": 8,
       "joueur": "Enzo",
-      "pts": 113,
-      "j": 99,
-      "v": 31,
+      "pts": 116,
+      "j": 100,
+      "v": 32,
       "n": 20,
       "d": 48,
-      "bp": 175,
-      "bc": 219,
-      "diff": -44
+      "bp": 179,
+      "bc": 221,
+      "diff": -42
      }
     ]
    }
@@ -35235,15 +35261,15 @@
     "matchs": 19
    },
    {
-    "joueur_foot": "Luis Rioja",
-    "poste": "Attaquant",
-    "buts_mpg": 9,
-    "buts_reels": 8,
-    "matchs": 17
-   },
-   {
     "joueur_foot": "Nicolò Barella",
     "poste": "Milieu",
+    "buts_mpg": 9,
+    "buts_reels": 10,
+    "matchs": 18
+   },
+   {
+    "joueur_foot": "Luis Rioja",
+    "poste": "Attaquant",
     "buts_mpg": 9,
     "buts_reels": 8,
     "matchs": 17
@@ -35267,9 +35293,9 @@
    {
     "joueur_foot": "Lautaro Martínez",
     "poste": "Attaquant",
-    "buts_mpg": 4,
+    "buts_mpg": 5,
     "buts_reels": 55,
-    "matchs": 47
+    "matchs": 48
    },
    {
     "joueur_foot": "Robert Lewandowski",
@@ -35300,18 +35326,18 @@
     "matchs": 30
    },
    {
+    "joueur_foot": "Marcus Thuram",
+    "poste": "Attaquant",
+    "buts_mpg": 8,
+    "buts_reels": 35,
+    "matchs": 37
+   },
+   {
     "joueur_foot": "Ollie Watkins",
     "poste": "Attaquant",
     "buts_mpg": 3,
     "buts_reels": 35,
     "matchs": 31
-   },
-   {
-    "joueur_foot": "Marcus Thuram",
-    "poste": "Attaquant",
-    "buts_mpg": 8,
-    "buts_reels": 34,
-    "matchs": 36
    },
    {
     "joueur_foot": "Mason Greenwood",
@@ -35364,8 +35390,8 @@
    },
    {
     "joueur_foot": "Christos Mandas",
-    "note_moy": 6.0,
-    "matchs": 14
+    "note_moy": 6.1,
+    "matchs": 15
    },
    {
     "joueur_foot": "Hervé Koffi",
@@ -35411,21 +35437,21 @@
   "meilleures_notes": [
    {
     "saison": 7,
-    "ligue": "Ligue 1",
-    "journee": 9,
-    "joueur": "Enzo",
-    "joueur_foot": "Achraf Hakimi",
-    "poste": "Défenseur",
+    "ligue": "Liga",
+    "journee": 14,
+    "joueur": "Maxime",
+    "joueur_foot": "Raphinha",
+    "poste": "Attaquant",
     "note_finale": 9.5,
     "buts_mpg": 0
    },
    {
     "saison": 7,
-    "ligue": "Premier League",
-    "journee": 11,
-    "joueur": "Maxime",
-    "joueur_foot": "Florian Wirtz",
-    "poste": "Milieu",
+    "ligue": "Ligue 1",
+    "journee": 9,
+    "joueur": "Enzo",
+    "joueur_foot": "Achraf Hakimi",
+    "poste": "Défenseur",
     "note_finale": 9.5,
     "buts_mpg": 0
    },
@@ -35441,41 +35467,31 @@
    },
    {
     "saison": 7,
-    "ligue": "Liga",
-    "journee": 14,
+    "ligue": "Premier League",
+    "journee": 11,
     "joueur": "Maxime",
-    "joueur_foot": "Raphinha",
-    "poste": "Attaquant",
+    "joueur_foot": "Florian Wirtz",
+    "poste": "Milieu",
     "note_finale": 9.5,
     "buts_mpg": 0
    },
    {
     "saison": 7,
-    "ligue": "Liga",
-    "journee": 4,
+    "ligue": "Ligue 2",
+    "journee": 3,
     "joueur": "Piel",
-    "joueur_foot": "Lucas Boyé",
+    "joueur_foot": "Ibrahima Baldé",
     "poste": "Attaquant",
     "note_finale": 9.0,
     "buts_mpg": 0
    },
    {
     "saison": 7,
-    "ligue": "Serie A",
-    "journee": 12,
-    "joueur": "Elie",
-    "joueur_foot": "Donyell Malen",
+    "ligue": "Liga",
+    "journee": 1,
+    "joueur": "Piel",
+    "joueur_foot": "Kylian Mbappé",
     "poste": "Attaquant",
-    "note_finale": 9.0,
-    "buts_mpg": 0
-   },
-   {
-    "saison": 7,
-    "ligue": "Serie A",
-    "journee": 4,
-    "joueur": "Enzo",
-    "joueur_foot": "Franco Mastantuono",
-    "poste": "Milieu",
     "note_finale": 9.0,
     "buts_mpg": 0
    },
@@ -35501,11 +35517,21 @@
    },
    {
     "saison": 7,
-    "ligue": "Ligue 2",
-    "journee": 3,
-    "joueur": "Piel",
-    "joueur_foot": "Ibrahima Baldé",
+    "ligue": "Liga",
+    "journee": 9,
+    "joueur": "Sylvain",
+    "joueur_foot": "Mikel Oyarzabal",
     "poste": "Attaquant",
+    "note_finale": 9.0,
+    "buts_mpg": 0
+   },
+   {
+    "saison": 7,
+    "ligue": "Premier League",
+    "journee": 11,
+    "joueur": "Emile",
+    "joueur_foot": "Keane Lewis-Potter",
+    "poste": "Défenseur",
     "note_finale": 9.0,
     "buts_mpg": 0
    }
@@ -35590,7 +35616,7 @@
    },
    {
     "saison": "8",
-    "cumul": "Emile",
+    "cumul": "Sylvain",
     "ligues": {
      "Liga": "Arsène",
      "Ligue 2": "Flo",
